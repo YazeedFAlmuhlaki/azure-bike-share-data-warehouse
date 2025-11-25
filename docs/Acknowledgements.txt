@@ -1,0 +1,11 @@
+Project: Data Warehouse Schema Design: Bike Share Analytics
+Author: Yazeed Faisal Almuhlaki
+
+Acknowledgements:
+
+I would like to acknowledge the assistance of Google's AI assistant, Gemini, in the preparation of the submission document for this project, "Bike_Share_Data_Warehouse_Project.pdf".
+
+The AI's role was focused on the final formatting and presentation of the project:
+- Assisting in the generation, debugging, and refinement of the LaTeX code used to create this professional report.
+
+All core concepts, schema design, and analytical decisions in this project are my own work.
